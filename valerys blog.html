@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Blog</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600&family=Lora:wght@400;500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      background-color: #D5B893;
+      color: #25344F;
+    }
+
+    .font-title {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-subtitle {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .font-text {
+      font-family: 'Lora', serif;
+    }
+
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 30px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+
+<body class="h-full font-text">
+
+<!-- HEADER -->
+<header class="w-full py-6 px-8 bg-white">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center">
+    <div>
+      <h1 class="font-title text-3xl font-bold">Valery’s Blog</h1>
+      <p class="font-subtitle text-sm opacity-80">Exploring the world one adventure at a time</p>
+    </div>
+    <div class="flex gap-8 font-subtitle">
+      <a href="#">Home</a>
+      <a href="#">Destinations</a>
+      <a href="#">About</a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="w-full py-24 px-8 text-center" style="background-color:#25344F; color:white;">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="font-title text-5xl font-bold mb-6">Discover Your Next Adventure</h2>
+    <p class="font-subtitle text-xl opacity-90">
+      Travel stories, tips, and inspiration from around the globe
+    </p>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="w-full py-16 px-8">
+  <div class="max-w-7xl mx-auto">
+    <h3 class="font-subtitle text-sm uppercase tracking-widest mb-8 opacity-70">Featured</h3>
+
+    <div class="rounded-3xl overflow-hidden shadow-xl card-hover">
+      <div class="relative h-96 bg-cover bg-center"
+        style="background-image:url('https://www.onthegotours.com/repository/London--Best-Places-to-Visit--On-The-Go-Tours-594831521635615_crop_710_0.jpg');">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="absolute bottom-0 p-12 text-white">
+          <h4 class="font-title text-4xl font-bold mb-2">
+            Discovering Pub Culture in London
+          </h4>
+          <p class="font-subtitle text-lg opacity-90">A Real British Experience</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<section class="w-full py-16 px-8">
+  <div class="max-w-4xl mx-auto bg-white rounded-2xl p-12 shadow-lg">
+
+    <h2 class="font-title text-4xl font-bold mb-4">
+      Discovering Pub Culture in London
+    </h2>
+    <p class="font-subtitle text-xl opacity-70 mb-8">
+      A Real British Experience
+    </p>
+
+    <p class="mb-6">
+      When you travel to London, visiting a pub is one of the best ways to experience British culture. Pubs are not only places where people drink beer, they are also social spaces where friends, families, and coworkers spend time together. The word “pub” comes from “public house,” which means it is a place open to everyone.
+    </p>
+
+    <img src="https://thumbs.dreamstime.com/b/londres-de-junio-en-el-exterior-del-pub-para-beber-y-socializi-112956149.jpg"
+         class="my-8 rounded-xl w-full" alt="Pub exterior">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">Drinks You Can Find in a Pub</h3>
+    <p class="mb-6">
+      London pubs offer different types of beer, especially ale and lager. Ale is usually served at room temperature, while lager is colder. Many pubs also offer cider and other drinks, so there are options for different tastes.
+    </p>
+
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/066/581/995/small/raise-a-glass-to-friendship-and-celebrate-with-beer-in-a-pub-photo.jpeg"
+         class="my-8 rounded-xl w-full" alt="Beers">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">When to Go to a Pub</h3>
+    <p class="mb-6">
+      The most popular time to visit a pub is after work, in the late afternoon or early evening. People go there to relax, talk with friends, and enjoy a drink after a long day.
+    </p>
+
+    <img src="https://d3dqioy2sca31t.cloudfront.net/Projects/cms/production/000/030/123/original/8c4c45ae8c67465b8bfdf486fd786474/article-england-london-pub-cheers.jpg"
+         class="my-8 rounded-xl w-full" alt="People in pub">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">The Best Place to Drink</h3>
+    <p class="mb-6">
+Inside a pub, many people prefer to stand near the bar instead of sitting at a table. Standing at the bar makes it easier to talk to other people. When the weather is good, it is very common to drink outside the pub.
+    </p>
+
+    <img src="https://thumbs.dreamstime.com/b/gente-fuera-de-un-pub-que-socializa-31812034.jpg"
+         class="my-8 rounded-xl w-full" alt="Outside pub">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">Ordering Your Drink</h3>
+    <p class="mb-6">
+      In London pubs, you don’t wait for a waiter. You go directly to the bar, order your drink, and pay immediately. It is important to be polite and wait for your turn. Tipping is not common in pubs.
+    </p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Dublin_City_Alcohol.jpg"
+         class="my-8 rounded-xl w-full" alt="Bar counter">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">What People Wear at a Pub</h3>
+    <p class="mb-6">
+      There is no special dress code for pubs. Most people wear casual clothes, especially if they come after work. Comfort is more important than dressing formally.
+    </p>
+
+    <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/07/93/94/79.jpg"
+         class="my-8 rounded-xl w-full" alt="Casual people">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">Pubs and Families</h3>
+    <p class="mb-6">
+      Many pubs are family-friendly during the day. It is normal to see families having lunch together. At night, pubs become more focused on adults.
+    </p>
+
+    <img src="https://st2.depositphotos.com/1037987/6825/i/450/depositphotos_68250359-stock-photo-group-of-friends-enjoying-drinks.jpg"
+         class="my-8 rounded-xl w-full" alt="Family pub">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">Eating at a Pub</h3>
+    <p class="mb-6">
+      Pubs also serve food, and the process is simple. You usually order food at the bar, just like drinks. Traditional pub food is very popular and part of the experience.
+    </p>
+
+    <img src="https://www.shutterstock.com/image-photo/assorted-fast-food-items-including-600nw-2500674497.jpg"
+         class="my-8 rounded-xl w-full" alt="Pub food">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">Talking to New People</h3>
+    <p class="mb-6">
+      Pubs are great places to start conversations. People are friendly and open, especially when standing at the bar. This makes pubs a good place for tourists to meet locals and practice English.
+    </p>
+
+    <img src="https://i.pinimg.com/736x/32/14/8f/32148fa8cefe99883f3b9176b8727c8a.jpg"
+         class="my-8 rounded-xl w-full" alt="Socializing">
+
+    <h3 class="font-title text-2xl font-bold mt-10 mb-4">My Personal Opinion</h3>
+    <p>
+      For me, pubs are an important part of British culture. They are relaxed, social, and welcoming. Visiting a pub makes you feel closer to the local lifestyle in London.
+    </p>
+
+  </div>
+</section>
+
+</body>
+</html>
